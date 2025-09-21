@@ -1,0 +1,12 @@
+databases:
+  main:
+    host: localhost
+    port: 5432
+    name: test
+    user: admin
+    password: admin123
+
+report:
+  users: 1DJFD2qutjdngrdB0TgLKn3sGSjKFAJs2xLND_Mlz-iw
+  transactions: 12LqpRFNtmuDhzEZlNQLFOODCLQN_ys-Ksge_ZAsQ57g
+  cards: 15igk9RmkJHkMDXim4whz3EJlQ44Bn3cmlY3UBLs5hCI
