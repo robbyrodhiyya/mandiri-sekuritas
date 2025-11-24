@@ -1,7 +1,6 @@
-# 📘 User Behavior & Risk Classification Analysis – Mandiri Sekuritas Technical Test
+# User Behavior & Risk Classification Analysis
 
-## 📌 Overview
-This repository contains the technical test submission for the **Data Analyst role**.  
+## Overview
 The objective is to analyze user behavior using public datasets (**user, card, transaction**) and communicate insights through SQL queries, curated datasets, and visual dashboards.  
 
 The dataset includes:
@@ -11,7 +10,7 @@ The dataset includes:
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 ```
 ├── config/
 │ ├── db_config.yaml
@@ -46,12 +45,11 @@ The dataset includes:
 │
 ├── main.py
 ├── README.md
-├── presentation.pdf
 └── requirements.txt
 ```
 ---
 
-## ⚙️ Setup Instructions
+## Setup Instructions
 
 ### 1. Requirements
 ```
@@ -61,7 +59,7 @@ The dataset includes:
 
 ### 2. Clone the repository
 ```bash
-git clone https://github.com/robbyrodhiyya/mandiri-sekuritas.git
+git clone https://github.com/robbyrodhiyya/creditcard-risk-analytics-pipeline.git
 ```
 
 ### 3. Install dependencies:
@@ -74,7 +72,7 @@ pip install -r requirements.txt
 python3 main.py
 ```
 ---
-## ▶️ What python3 main.py Does
+## What python3 main.py Does
 ```
 The script is designed as an end-to-end ETL and analysis pipeline:
 
